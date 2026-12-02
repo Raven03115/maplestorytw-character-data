@@ -2,7 +2,7 @@
   "meta": {
     "character_name": "余盼",
     "character_id": "adele",
-    "fetched_at": "2026-12-01T10:43:28.098Z",
+    "fetched_at": "2026-12-02T08:49:58.523Z",
     "cache_status": "MISS",
     "partial": false,
     "warnings": [
@@ -1748,7 +1748,7 @@
       ]
     },
     {
-      "set_name": "首領飾品組",
+      "set_name": "BOSS飾品組",
       "equipped_count": 2,
       "effects": [],
       "full_set_options": [
