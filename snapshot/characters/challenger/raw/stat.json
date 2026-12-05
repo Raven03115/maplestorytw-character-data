@@ -4,11 +4,11 @@
   "final_stat": [
     {
       "stat_name": "最低屬性攻擊力",
-      "stat_value": "75790315"
+      "stat_value": "56236587"
     },
     {
       "stat_name": "最高屬性攻擊力",
-      "stat_value": "89165073"
+      "stat_value": "66160689"
     },
     {
       "stat_name": "傷害",
@@ -16,27 +16,27 @@
     },
     {
       "stat_name": "BOSS怪物傷害",
-      "stat_value": "334.00"
+      "stat_value": "317.00"
     },
     {
       "stat_name": "最終傷害",
-      "stat_value": "172.21"
+      "stat_value": "126.84"
     },
     {
       "stat_name": "無視防禦率",
-      "stat_value": "93.09"
+      "stat_value": "92.26"
     },
     {
       "stat_name": "爆擊機率",
-      "stat_value": "138"
+      "stat_value": "104"
     },
     {
       "stat_name": "爆擊傷害",
-      "stat_value": "96.00"
+      "stat_value": "59.00"
     },
     {
       "stat_name": "狀態異常耐性",
-      "stat_value": "64"
+      "stat_value": "60"
     },
     {
       "stat_name": "格擋",
@@ -44,11 +44,11 @@
     },
     {
       "stat_name": "防禦力",
-      "stat_value": "67726"
+      "stat_value": "65003"
     },
     {
       "stat_name": "移動速度",
-      "stat_value": "168"
+      "stat_value": "160"
     },
     {
       "stat_name": "跳躍力",
@@ -68,27 +68,27 @@
     },
     {
       "stat_name": "STR",
-      "stat_value": "6913"
+      "stat_value": "6213"
     },
     {
       "stat_name": "DEX",
-      "stat_value": "52573"
+      "stat_value": "51169"
     },
     {
       "stat_name": "INT",
-      "stat_value": "4432"
+      "stat_value": "4012"
     },
     {
       "stat_name": "LUK",
-      "stat_value": "4302"
+      "stat_value": "3882"
     },
     {
       "stat_name": "HP",
-      "stat_value": "70091"
+      "stat_value": "64731"
     },
     {
       "stat_name": "MP",
-      "stat_value": "41038"
+      "stat_value": "40038"
     },
     {
       "stat_name": "AP配點STR",
@@ -120,11 +120,11 @@
     },
     {
       "stat_name": "楓幣獲得量",
-      "stat_value": "14"
+      "stat_value": "10"
     },
     {
       "stat_name": "Buff持續時間",
-      "stat_value": "47"
+      "stat_value": "22"
     },
     {
       "stat_name": "攻擊速度",
@@ -132,7 +132,7 @@
     },
     {
       "stat_name": "一般怪物傷害",
-      "stat_value": "127.00"
+      "stat_value": "87.00"
     },
     {
       "stat_name": "冷卻時間減少(秒)",
@@ -140,7 +140,7 @@
     },
     {
       "stat_name": "冷卻時間減少(％)",
-      "stat_value": "6"
+      "stat_value": "0"
     },
     {
       "stat_name": "未套用冷卻時間",
@@ -160,62 +160,25 @@
     },
     {
       "stat_name": "獲得額外經驗值",
-      "stat_value": "85.00"
+      "stat_value": "55.00"
     },
     {
       "stat_name": "攻擊力",
-      "stat_value": "5788"
+      "stat_value": "5308"
     },
     {
       "stat_name": "魔法攻擊力",
-      "stat_value": "1652"
+      "stat_value": "1644"
     },
     {
       "stat_name": "戰鬥力",
-      "stat_value": "135032697"
+      "stat_value": "79737300"
     },
     {
       "stat_name": "召喚獸持續時間增加",
-      "stat_value": "10"
+      "stat_value": "0"
     }
   ],
   "remain_ap": 0,
-  "mentorship_stat": [
-    {
-      "stat_name": "師徒等級",
-      "stat_value": "3"
-    },
-    {
-      "stat_name": "師徒累積內功",
-      "stat_value": "2800"
-    },
-    {
-      "stat_name": "攻擊力",
-      "stat_value": "7"
-    },
-    {
-      "stat_name": "魔法攻擊力",
-      "stat_value": "7"
-    },
-    {
-      "stat_name": "獲得額外經驗值",
-      "stat_value": "10.00"
-    },
-    {
-      "stat_name": "BOSS怪物傷害",
-      "stat_value": "7.00"
-    },
-    {
-      "stat_name": "怪物公園經驗值",
-      "stat_value": "15.00"
-    },
-    {
-      "stat_name": "靈魂艾爾達碎片掉落率",
-      "stat_value": "12.00"
-    },
-    {
-      "stat_name": "祕法符文強化費用優惠",
-      "stat_value": "100.00"
-    }
-  ]
+  "mentorship_stat": []
 }

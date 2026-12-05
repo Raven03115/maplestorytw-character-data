@@ -2,7 +2,7 @@
   "meta": {
     "character_name": "余盼",
     "character_id": "adele",
-    "fetched_at": "2026-12-05T07:29:59.828Z",
+    "fetched_at": "2026-12-05T17:04:58.825Z",
     "cache_status": "MISS",
     "partial": false,
     "warnings": [
@@ -2480,35 +2480,7 @@
       }
     ],
     "artifact_remaining_ap": 1,
-    "champions": [
-      {
-        "champion_name": "余盼",
-        "champion_slot": 1,
-        "champion_grade": "C",
-        "champion_class": "阿戴爾",
-        "champion_badge_info": []
-      },
-      {
-        "champion_name": "豹豹奶霜",
-        "champion_slot": 2,
-        "champion_grade": "SS",
-        "champion_class": "狂豹獵人",
-        "champion_badge_info": [
-          {
-            "stat": "增加全屬性 20、最大HP/MP 1000"
-          },
-          {
-            "stat": "攻擊力/魔力增加 10"
-          },
-          {
-            "stat": "攻擊Boss怪物時傷害增加5%"
-          },
-          {
-            "stat": "爆擊傷害增加3.00%"
-          }
-        ]
-      }
-    ],
+    "champions": [],
     "champion_badges": [
       {
         "stat": "增加全屬性 20、最大HP/MP 1000"

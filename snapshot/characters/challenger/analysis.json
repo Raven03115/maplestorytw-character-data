@@ -2,7 +2,7 @@
   "meta": {
     "character_name": "豹豹奶霜",
     "character_id": "challenger",
-    "fetched_at": "2026-12-05T07:29:52.385Z",
+    "fetched_at": "2026-12-05T17:04:51.996Z",
     "cache_status": "MISS",
     "partial": false,
     "warnings": [
@@ -38,30 +38,30 @@
     "guild": "卡巴拉"
   },
   "combat_summary": {
-    "combat_power": "135032697",
+    "combat_power": "79737300",
     "main_stat": {
       "name": "DEX",
-      "value": "52573"
+      "value": "51169"
     },
     "secondary_stat": {
       "name": "STR",
-      "value": "6913"
+      "value": "6213"
     },
     "sub_stat": {
       "name": "STR",
-      "value": "6913"
+      "value": "6213"
     },
-    "attack_power": "5788",
+    "attack_power": "5308",
     "damage": "93.00",
-    "boss_damage": "334.00",
-    "ignore_defense": "93.09",
-    "critical_rate": "138",
-    "critical_damage": "96.00",
-    "final_damage": "172.21",
-    "buff_duration": "47",
+    "boss_damage": "317.00",
+    "ignore_defense": "92.26",
+    "critical_rate": "104",
+    "critical_damage": "59.00",
+    "final_damage": "126.84",
+    "buff_duration": "22",
     "cooldown_reduction": {
       "seconds": "4",
-      "percent": "6"
+      "percent": "0"
     },
     "arc": null,
     "aut": "470"
@@ -2673,35 +2673,7 @@
       }
     ],
     "artifact_remaining_ap": 0,
-    "champions": [
-      {
-        "champion_name": "余盼",
-        "champion_slot": 1,
-        "champion_grade": "C",
-        "champion_class": "阿戴爾",
-        "champion_badge_info": []
-      },
-      {
-        "champion_name": "豹豹奶霜",
-        "champion_slot": 2,
-        "champion_grade": "SS",
-        "champion_class": "狂豹獵人",
-        "champion_badge_info": [
-          {
-            "stat": "增加全屬性 20、最大HP/MP 1000"
-          },
-          {
-            "stat": "攻擊力/魔力增加 10"
-          },
-          {
-            "stat": "攻擊Boss怪物時傷害增加5%"
-          },
-          {
-            "stat": "爆擊傷害增加3.00%"
-          }
-        ]
-      }
-    ],
+    "champions": [],
     "champion_badges": [
       {
         "stat": "增加全屬性 20、最大HP/MP 1000"
