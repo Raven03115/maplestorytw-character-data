@@ -2,7 +2,7 @@
   "meta": {
     "character_name": "豹豹奶霜",
     "character_id": "challenger",
-    "fetched_at": "2026-12-05T17:04:51.996Z",
+    "fetched_at": "2026-12-05T23:10:22.815Z",
     "cache_status": "MISS",
     "partial": false,
     "warnings": [
@@ -38,33 +38,33 @@
     "guild": "卡巴拉"
   },
   "combat_summary": {
-    "combat_power": "79737300",
+    "combat_power": "124175096",
     "main_stat": {
       "name": "DEX",
-      "value": "51169"
+      "value": "46597"
     },
     "secondary_stat": {
       "name": "STR",
-      "value": "6213"
+      "value": "6205"
     },
     "sub_stat": {
       "name": "STR",
-      "value": "6213"
+      "value": "6205"
     },
-    "attack_power": "5308",
-    "damage": "93.00",
-    "boss_damage": "317.00",
-    "ignore_defense": "92.26",
-    "critical_rate": "104",
-    "critical_damage": "59.00",
-    "final_damage": "126.84",
-    "buff_duration": "22",
+    "attack_power": "5425",
+    "damage": "96.00",
+    "boss_damage": "389.00",
+    "ignore_defense": "96.87",
+    "critical_rate": "157",
+    "critical_damage": "96.00",
+    "final_damage": "172.21",
+    "buff_duration": "47",
     "cooldown_reduction": {
       "seconds": "4",
-      "percent": "0"
+      "percent": "6"
     },
     "arc": null,
-    "aut": "470"
+    "aut": "480"
   },
   "weapon_secondary_emblem": [
     {
@@ -277,29 +277,29 @@
       "part": "眼飾",
       "equipment_type": "眼飾",
       "name": "拉圖斯標誌",
-      "starforce": "18",
-      "scroll_upgrade": "6",
+      "starforce": "17",
+      "scroll_upgrade": "0",
       "potential_grade": "傳說",
       "potential_lines": [
-        "DEX +12%",
-        "MaxMP +9%",
-        "MaxMP +9%"
+        "道具掉落率 +20%",
+        "道具掉落率 +20%",
+        "防禦力 +240"
       ],
-      "additional_potential_grade": "特殊",
+      "additional_potential_grade": null,
       "additional_potential_lines": [
-        "物理攻擊力 +10",
-        "移動速度 +4",
-        "跳躍力 +4"
+        null,
+        null,
+        null
       ],
       "flame_additional_options": {
-        "str": "0",
+        "str": "12",
         "dex": "0",
-        "int": "0",
-        "luk": "0",
-        "max_hp": "0",
+        "int": "4",
+        "luk": "16",
+        "max_hp": "840",
         "max_mp": "0",
         "attack_power": "0",
-        "magic_power": "0",
+        "magic_power": "1",
         "armor": "0",
         "speed": "0",
         "jump": "0",
@@ -329,15 +329,15 @@
       "scroll_upgrade": "8",
       "potential_grade": "傳說",
       "potential_lines": [
-        "DEX +12%",
-        "INT +9%",
-        "DEX +9%"
+        "道具掉落率 +20%",
+        "LUK +9%",
+        "全屬性 +6%"
       ],
-      "additional_potential_grade": "稀有",
+      "additional_potential_grade": "特殊",
       "additional_potential_lines": [
-        "物理攻擊力 +11",
-        "MaxMP +100",
-        "STR +2%"
+        "物理攻擊力 +10",
+        "MaxMP +60",
+        "跳躍力 +4"
       ],
       "flame_additional_options": {
         "str": "0",
@@ -345,7 +345,7 @@
         "int": "0",
         "luk": "0",
         "max_hp": "0",
-        "max_mp": "450",
+        "max_mp": "0",
         "attack_power": "0",
         "magic_power": "0",
         "armor": "0",
@@ -353,7 +353,7 @@
         "jump": "0",
         "boss_damage": "0",
         "damage": "0",
-        "all_stat": "2",
+        "all_stat": "0",
         "equipment_level_decrease": 0
       },
       "exceptional_options": {
@@ -708,20 +708,20 @@
     {
       "part": "戒指1",
       "equipment_type": "戒指",
-      "name": "巨大的恐怖",
-      "starforce": "20",
+      "name": "泰涅布利斯遠征隊戒指",
+      "starforce": "0",
       "scroll_upgrade": "3",
       "potential_grade": "傳說",
       "potential_lines": [
-        "DEX +13%",
-        "全屬性 +7%",
-        "DEX +10%"
+        "道具掉落率 +20%",
+        "DEX +9%",
+        "DEX +9%"
       ],
-      "additional_potential_grade": "稀有",
+      "additional_potential_grade": "特殊",
       "additional_potential_lines": [
-        "DEX +5%",
-        "DEX +3%",
-        "STR +11"
+        "物理攻擊力 +10",
+        "移動速度 +4",
+        "移動速度 +4"
       ],
       "flame_additional_options": {
         "str": "0",
@@ -756,14 +756,14 @@
     {
       "part": "戒指2",
       "equipment_type": "戒指",
-      "name": "規範戒指",
+      "name": "覺醒戒指",
       "starforce": "0",
-      "scroll_upgrade": "0",
-      "potential_grade": null,
+      "scroll_upgrade": "3",
+      "potential_grade": "傳說",
       "potential_lines": [
-        null,
-        null,
-        null
+        "楓幣獲得量 +20%",
+        "DEX +9%",
+        "DEX +9%"
       ],
       "additional_potential_grade": null,
       "additional_potential_lines": [
@@ -810,14 +810,14 @@
       "potential_grade": "傳說",
       "potential_lines": [
         "DEX +12%",
-        "HP恢復道具及恢復技能效率 +30%",
-        "全屬性 +6%"
+        "楓幣獲得量 +20%",
+        "STR +9%"
       ],
-      "additional_potential_grade": "特殊",
+      "additional_potential_grade": "稀有",
       "additional_potential_lines": [
-        "物理攻擊力 +10",
-        "物理攻擊力 +3",
-        "防禦力 +60"
+        "物理攻擊力 +11",
+        "DEX +10",
+        "DEX +10"
       ],
       "flame_additional_options": {
         "str": "0",
@@ -852,20 +852,20 @@
     {
       "part": "戒指4",
       "equipment_type": "戒指",
-      "name": "永恆火焰戒指",
+      "name": "GLORY小隊戒指：總司令",
       "starforce": "0",
       "scroll_upgrade": "0",
       "potential_grade": "傳說",
       "potential_lines": [
-        "DEX +12%",
-        "DEX +9%",
-        "全屬性 +6%"
+        "道具掉落率 +20%",
+        "HP恢復道具及恢復技能效率 +30%",
+        "DEX +9%"
       ],
-      "additional_potential_grade": "稀有",
+      "additional_potential_grade": null,
       "additional_potential_lines": [
-        "DEX +14",
-        "物理攻擊力 +10",
-        "DEX +10"
+        null,
+        null,
+        null
       ],
       "flame_additional_options": {
         "str": "0",
@@ -902,24 +902,24 @@
       "equipment_type": "墜飾",
       "name": "頂級培羅德烙印墜飾",
       "starforce": "17",
-      "scroll_upgrade": "7",
+      "scroll_upgrade": "0",
       "potential_grade": "傳說",
       "potential_lines": [
-        "DEX +12%",
-        "MaxMP +12%",
-        "DEX +9%"
+        "楓幣獲得量 +20%",
+        "LUK +9%",
+        "LUK +9%"
       ],
-      "additional_potential_grade": "稀有",
+      "additional_potential_grade": null,
       "additional_potential_lines": [
-        "DEX +14",
-        "DEX +2%",
-        "DEX +2%"
+        null,
+        null,
+        null
       ],
       "flame_additional_options": {
         "str": "0",
-        "dex": "8",
+        "dex": "0",
         "int": "0",
-        "luk": "8",
+        "luk": "0",
         "max_hp": "0",
         "max_mp": "0",
         "attack_power": "0",
@@ -929,7 +929,7 @@
         "jump": "0",
         "boss_damage": "0",
         "damage": "0",
-        "all_stat": "3",
+        "all_stat": "0",
         "equipment_level_decrease": 0
       },
       "exceptional_options": {
@@ -1284,20 +1284,20 @@
     {
       "part": "墜飾2",
       "equipment_type": "墜飾",
-      "name": "頂級培羅德烙印墜飾",
-      "starforce": "17",
-      "scroll_upgrade": "7",
-      "potential_grade": "傳說",
+      "name": "精靈墜飾",
+      "starforce": "0",
+      "scroll_upgrade": "0",
+      "potential_grade": null,
       "potential_lines": [
-        "所有技能的MP消耗 -30%",
-        "DEX +9%",
-        "DEX +9%"
+        null,
+        null,
+        null
       ],
-      "additional_potential_grade": "特殊",
+      "additional_potential_grade": null,
       "additional_potential_lines": [
-        "移動速度 +6",
-        "物理攻擊力 +10",
-        "跳躍力 +4"
+        null,
+        null,
+        null
       ],
       "flame_additional_options": {
         "str": "0",
@@ -1623,13 +1623,13 @@
     },
     {
       "name": "真實符文：阿爾克斯",
-      "level": 10,
-      "force": "100",
-      "growth_count": 1100,
-      "required_growth_count": 1100,
+      "level": 11,
+      "force": "110",
+      "growth_count": 0,
+      "required_growth_count": 1309,
       "stat_increase": {
         "str": "0",
-        "dex": "2300",
+        "dex": "2500",
         "int": "0",
         "luk": "0",
         "hp": "0"
@@ -1653,7 +1653,7 @@
       "name": "真實符文：桃源境",
       "level": 6,
       "force": "60",
-      "growth_count": 2138,
+      "growth_count": 2159,
       "required_growth_count": 444,
       "stat_increase": {
         "str": "0",
@@ -1667,7 +1667,7 @@
       "name": "真實符文：阿爾特利亞",
       "level": 6,
       "force": "60",
-      "growth_count": 1511,
+      "growth_count": 1532,
       "required_growth_count": 444,
       "stat_increase": {
         "str": "0",
@@ -1681,7 +1681,7 @@
       "name": "真實符文：卡爾西溫",
       "level": 5,
       "force": "50",
-      "growth_count": 737,
+      "growth_count": 758,
       "required_growth_count": 325,
       "stat_increase": {
         "str": "0",
@@ -1845,15 +1845,11 @@
     },
     {
       "set_name": "漆黑BOSS套裝",
-      "equipped_count": 3,
+      "equipped_count": 2,
       "effects": [
         {
           "set_count": 2,
           "set_option": "全屬性 +10, 最大HP +250, 攻擊力 +10, 魔法攻擊力 +10, 攻擊Boss怪物時傷害 +10%"
-        },
-        {
-          "set_count": 3,
-          "set_option": "全屬性 +10, 最大HP +250, 攻擊力 +10, 魔法攻擊力 +10, 防禦力 +250, 無視怪物防禦率 +10%"
         }
       ],
       "full_set_options": [
@@ -2037,7 +2033,7 @@
     "grade": "傳說",
     "active_preset": 2,
     "active_preset_grade": "傳說",
-    "remaining_fame": 7931038,
+    "remaining_fame": 7966248,
     "lines": [
       {
         "ability_no": "1",
@@ -2327,7 +2323,7 @@
     {
       "core_name": "另一個咬擊VI/終極攻擊VI/陷阱散佈器VI",
       "core_type": "精通核心",
-      "core_level": 26
+      "core_level": 27
     },
     {
       "core_name": "指令：掠食者之眼",
@@ -2673,7 +2669,35 @@
       }
     ],
     "artifact_remaining_ap": 0,
-    "champions": [],
+    "champions": [
+      {
+        "champion_name": "余盼",
+        "champion_slot": 1,
+        "champion_grade": "C",
+        "champion_class": "阿戴爾",
+        "champion_badge_info": []
+      },
+      {
+        "champion_name": "豹豹奶霜",
+        "champion_slot": 2,
+        "champion_grade": "SS",
+        "champion_class": "狂豹獵人",
+        "champion_badge_info": [
+          {
+            "stat": "增加全屬性 20、最大HP/MP 1000"
+          },
+          {
+            "stat": "攻擊力/魔力增加 10"
+          },
+          {
+            "stat": "攻擊Boss怪物時傷害增加5%"
+          },
+          {
+            "stat": "爆擊傷害增加3.00%"
+          }
+        ]
+      }
+    ],
     "champion_badges": [
       {
         "stat": "增加全屬性 20、最大HP/MP 1000"
