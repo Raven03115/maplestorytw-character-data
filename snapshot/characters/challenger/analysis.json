@@ -2,7 +2,7 @@
   "meta": {
     "character_name": "豹豹奶霜",
     "character_id": "challenger",
-    "fetched_at": "2026-12-06T16:59:28.998Z",
+    "fetched_at": "2026-12-06T23:15:14.433Z",
     "cache_status": "MISS",
     "partial": false,
     "warnings": [
@@ -38,10 +38,10 @@
     "guild": "卡巴拉"
   },
   "combat_summary": {
-    "combat_power": "124175096",
+    "combat_power": "115914400",
     "main_stat": {
       "name": "DEX",
-      "value": "46597"
+      "value": "46773"
     },
     "secondary_stat": {
       "name": "STR",
@@ -51,11 +51,11 @@
       "name": "STR",
       "value": "6205"
     },
-    "attack_power": "5425",
+    "attack_power": "5444",
     "damage": "93.00",
-    "boss_damage": "389.00",
-    "ignore_defense": "96.08",
-    "critical_rate": "157",
+    "boss_damage": "349.00",
+    "ignore_defense": "93.47",
+    "critical_rate": "138",
     "critical_damage": "96.00",
     "final_damage": "172.21",
     "buff_duration": "47",
@@ -1653,7 +1653,7 @@
       "name": "真實符文：桃源境",
       "level": 6,
       "force": "60",
-      "growth_count": 2159,
+      "growth_count": 2180,
       "required_growth_count": 444,
       "stat_increase": {
         "str": "0",
@@ -1667,7 +1667,7 @@
       "name": "真實符文：阿爾特利亞",
       "level": 6,
       "force": "60",
-      "growth_count": 1532,
+      "growth_count": 1553,
       "required_growth_count": 444,
       "stat_increase": {
         "str": "0",
@@ -1681,7 +1681,7 @@
       "name": "真實符文：卡爾西溫",
       "level": 5,
       "force": "50",
-      "growth_count": 758,
+      "growth_count": 779,
       "required_growth_count": 325,
       "stat_increase": {
         "str": "0",
@@ -2033,7 +2033,7 @@
     "grade": "傳說",
     "active_preset": 2,
     "active_preset_grade": "傳說",
-    "remaining_fame": 7966248,
+    "remaining_fame": 7971448,
     "lines": [
       {
         "ability_no": "1",

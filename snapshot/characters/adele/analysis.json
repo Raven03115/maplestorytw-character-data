@@ -2,7 +2,7 @@
   "meta": {
     "character_name": "余盼",
     "character_id": "adele",
-    "fetched_at": "2026-12-06T16:59:36.061Z",
+    "fetched_at": "2026-12-06T23:15:32.571Z",
     "cache_status": "MISS",
     "partial": false,
     "warnings": [
@@ -38,27 +38,27 @@
     "guild": "薄冰"
   },
   "combat_summary": {
-    "combat_power": "15450740",
+    "combat_power": "14834244",
     "main_stat": {
       "name": "STR",
-      "value": "30694"
+      "value": "30528"
     },
     "secondary_stat": {
       "name": "DEX",
-      "value": "3319"
+      "value": "3323"
     },
     "sub_stat": {
       "name": "DEX",
-      "value": "3319"
+      "value": "3323"
     },
-    "attack_power": "2118",
-    "damage": "114.00",
-    "boss_damage": "341.00",
-    "ignore_defense": "97.03",
-    "critical_rate": "155",
-    "critical_damage": "80.35",
-    "final_damage": "80.69",
-    "buff_duration": "53",
+    "attack_power": "2017",
+    "damage": "115.00",
+    "boss_damage": "271.00",
+    "ignore_defense": "92.19",
+    "critical_rate": "132",
+    "critical_damage": "88.35",
+    "final_damage": "82.08",
+    "buff_duration": "55",
     "cooldown_reduction": {
       "seconds": "0",
       "percent": "6"
@@ -2463,23 +2463,35 @@
         "level": 10
       },
       {
-        "name": "Buff持續時間增加18%",
-        "level": 9
+        "name": "Buff持續時間增加20%",
+        "level": 10
       },
       {
-        "name": "爆擊機率增加18%",
-        "level": 9
+        "name": "冷卻時間未套用機率增加0.75%",
+        "level": 1
+      },
+      {
+        "name": "楓幣獲得量增加1%",
+        "level": 1
+      },
+      {
+        "name": "道具掉落率增加1%",
+        "level": 1
+      },
+      {
+        "name": "爆擊機率增加20%",
+        "level": 10
       },
       {
         "name": "爆擊傷害增加4.00%",
         "level": 10
       },
       {
-        "name": "終極攻擊類技能的傷害增加27%",
-        "level": 9
+        "name": "終極攻擊類技能的傷害增加30%",
+        "level": 10
       }
     ],
-    "artifact_remaining_ap": 1,
+    "artifact_remaining_ap": 0,
     "champions": [
       {
         "champion_name": "余盼",
