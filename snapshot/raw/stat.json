@@ -4,19 +4,19 @@
   "final_stat": [
     {
       "stat_name": "最低屬性攻擊力",
-      "stat_value": "63439335"
+      "stat_value": "79412521"
     },
     {
       "stat_name": "最高屬性攻擊力",
-      "stat_value": "74634508"
+      "stat_value": "92340137"
     },
     {
       "stat_name": "傷害",
-      "stat_value": "93.00"
+      "stat_value": "123.00"
     },
     {
       "stat_name": "BOSS怪物傷害",
-      "stat_value": "349.00"
+      "stat_value": "419.00"
     },
     {
       "stat_name": "最終傷害",
@@ -24,15 +24,15 @@
     },
     {
       "stat_name": "無視防禦率",
-      "stat_value": "93.47"
+      "stat_value": "96.97"
     },
     {
       "stat_name": "爆擊機率",
-      "stat_value": "138"
+      "stat_value": "178"
     },
     {
       "stat_name": "爆擊傷害",
-      "stat_value": "96.00"
+      "stat_value": "143.00"
     },
     {
       "stat_name": "狀態異常耐性",
@@ -44,11 +44,11 @@
     },
     {
       "stat_name": "防禦力",
-      "stat_value": "61877"
+      "stat_value": "61804"
     },
     {
       "stat_name": "移動速度",
-      "stat_value": "168"
+      "stat_value": "210"
     },
     {
       "stat_name": "跳躍力",
@@ -72,7 +72,7 @@
     },
     {
       "stat_name": "DEX",
-      "stat_value": "46773"
+      "stat_value": "46652"
     },
     {
       "stat_name": "INT",
@@ -84,11 +84,11 @@
     },
     {
       "stat_name": "HP",
-      "stat_value": "88389"
+      "stat_value": "102280"
     },
     {
       "stat_name": "MP",
-      "stat_value": "47213"
+      "stat_value": "58004"
     },
     {
       "stat_name": "AP配點STR",
@@ -116,7 +116,7 @@
     },
     {
       "stat_name": "道具掉落率",
-      "stat_value": "141"
+      "stat_value": "165"
     },
     {
       "stat_name": "楓幣獲得量",
@@ -132,7 +132,7 @@
     },
     {
       "stat_name": "一般怪物傷害",
-      "stat_value": "127.00"
+      "stat_value": "87.00"
     },
     {
       "stat_name": "冷卻時間減少(秒)",
@@ -156,23 +156,23 @@
     },
     {
       "stat_name": "武器熟練度",
-      "stat_value": "85"
+      "stat_value": "86"
     },
     {
       "stat_name": "獲得額外經驗值",
-      "stat_value": "125.00"
+      "stat_value": "150.00"
     },
     {
       "stat_name": "攻擊力",
-      "stat_value": "5444"
+      "stat_value": "5844"
     },
     {
       "stat_name": "魔法攻擊力",
-      "stat_value": "1512"
+      "stat_value": "1705"
     },
     {
       "stat_name": "戰鬥力",
-      "stat_value": "115914400"
+      "stat_value": "124175096"
     },
     {
       "stat_name": "召喚獸持續時間增加",
@@ -187,7 +187,7 @@
     },
     {
       "stat_name": "師徒累積內功",
-      "stat_value": "2800"
+      "stat_value": "3000"
     },
     {
       "stat_name": "攻擊力",
