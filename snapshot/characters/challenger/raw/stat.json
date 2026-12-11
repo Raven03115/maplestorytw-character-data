@@ -4,19 +4,19 @@
   "final_stat": [
     {
       "stat_name": "最低屬性攻擊力",
-      "stat_value": "79412521"
+      "stat_value": "67564916"
     },
     {
       "stat_name": "最高屬性攻擊力",
-      "stat_value": "92340137"
+      "stat_value": "78563853"
     },
     {
       "stat_name": "傷害",
-      "stat_value": "123.00"
+      "stat_value": "93.00"
     },
     {
       "stat_name": "BOSS怪物傷害",
-      "stat_value": "419.00"
+      "stat_value": "394.00"
     },
     {
       "stat_name": "最終傷害",
@@ -24,7 +24,7 @@
     },
     {
       "stat_name": "無視防禦率",
-      "stat_value": "96.97"
+      "stat_value": "96.44"
     },
     {
       "stat_name": "爆擊機率",
@@ -32,7 +32,7 @@
     },
     {
       "stat_name": "爆擊傷害",
-      "stat_value": "143.00"
+      "stat_value": "113.00"
     },
     {
       "stat_name": "狀態異常耐性",
@@ -44,7 +44,7 @@
     },
     {
       "stat_name": "防禦力",
-      "stat_value": "61804"
+      "stat_value": "62033"
     },
     {
       "stat_name": "移動速度",
@@ -164,15 +164,15 @@
     },
     {
       "stat_name": "攻擊力",
-      "stat_value": "5844"
+      "stat_value": "5745"
     },
     {
       "stat_name": "魔法攻擊力",
-      "stat_value": "1705"
+      "stat_value": "1662"
     },
     {
       "stat_name": "戰鬥力",
-      "stat_value": "124175096"
+      "stat_value": "125318513"
     },
     {
       "stat_name": "召喚獸持續時間增加",
@@ -187,7 +187,7 @@
     },
     {
       "stat_name": "師徒累積內功",
-      "stat_value": "3000"
+      "stat_value": "2900"
     },
     {
       "stat_name": "攻擊力",
